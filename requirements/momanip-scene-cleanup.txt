@@ -1,0 +1,5 @@
+# Standalone USD for scene cleanup in Isaac's simulator Python, which has no pxr before Kit starts
+# (src/long_horizon_vla/utils/pinned_usd.py). Variants are built with the physics environment's 25.5.
+# Install with: <python> -m pip install --target DIR -r requirements/momanip-scene-cleanup.txt
+# and export MOMANIP_USD_CORE_DIR=DIR.
+usd-core==25.5

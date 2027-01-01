@@ -1,0 +1,67 @@
+{
+  "comment": "Dynamic entries are subprocesses launched with python -m.",
+  "entries": [
+    "tools/momanip_benchmark.py",
+    "tools/run_momanip_model_eval.py",
+    "tools/export_native_replay.py",
+    "tools/check_package_snapshots.py",
+    "tools/verify_asset_bundle.py",
+    "examples/dummy_policy/server.py",
+    "examples/dummy_policy/model_adapter.py",
+    "examples/dummy_policy/pi05_adapter.py",
+    "examples/dummy_policy/groot16_adapter.py",
+    "examples/dummy_policy/navfom_adapter.py",
+    "examples/dummy_policy/openwam_adapter.py",
+    "examples/dummy_policy/memoryvla_adapter.py",
+    "examples/dummy_policy/navpi05_adapter.py",
+    "tools/compare_policy_requests.py",
+    "tools/check_policy_traces.py",
+    "tools/report_paper_metrics.py",
+    "tools/inspect_policy_diagnostics.py",
+    "tools/replay_policy_actions.py",
+    "tools/compare_policy_results.py"
+  ],
+  "dynamic": {
+    "long_horizon_vla.benchmark.native_export": "trusted scene preparation (python -m)",
+    "long_horizon_vla.benchmark.native_policy": "standalone online policy (python -m)",
+    "long_horizon_vla.benchmark.native_replay": "standalone certificate replay (python -m)",
+    "long_horizon_vla.benchmark.records": "archived certificate reader (python -m)",
+    "long_horizon_vla.app.render.momanip.offline_render_app": "benchmark/render.py (python -m)",
+    "long_horizon_vla.app.datagen.export_episode_native_dataset": "benchmark/render.py (python -m)",
+    "long_horizon_vla.app.eval.momanip_pick_v0_eval_app": "tools/run_momanip_model_eval.py (python -m)"
+  },
+  "forbidden": [
+    "envflow",
+    "physics_simulator",
+    "synthnova_config",
+    "simgen_motion_planner",
+    "render_simulator",
+    "auro_utils",
+    "galbot_dataset_utils",
+    "lerobot",
+    "assets_manager"
+  ],
+  "watched": [
+    "gr00t",
+    "openpi",
+    "carb",
+    "isaacsim",
+    "omni",
+    "pxr",
+    "pyroki",
+    "jax",
+    "jaxls",
+    "jaxlie",
+    "jax_dataclasses",
+    "mobile_manipulation_rl",
+    "mujoco"
+  ],
+  "runtime_files": {
+    "src/long_horizon_vla/app/render/momanip/offline_render_config.json": "eb99e36152e0c4b1e458ae541c4292a7ccf52a6a4be39687fbf7d17bf4f2d88e",
+    "src/long_horizon_vla/app/render/momanip/readdir_metadata_cache.c": "4a02664d13b3b24baa2d7cadbce76abdc2e64d5c717256b304fe1a53ecb5d796",
+    "src/long_horizon_vla/common/kit_experience.py": "610a1d26144dbe0102ac9a94aef1eed1b6991062ebde506c1e9849783b892fc3",
+    "src/long_horizon_vla/config/momanip_instruction_taxonomy_v2.json": "f3ef2a1bf6903f21ee6322008f7fd49991f256ffd9b0b79a0228afe9a807381d",
+    "src/long_horizon_vla/task/native_static_flex_cache.c": "bf23c8dcf979c88fa84b42422d7a8cb883228c14b94f1ae7402f9ebc9e8b6183",
+    "src/long_horizon_vla/config/momanip_event_config.json": "20d70863cabb160d19c1206a7a316b563e36406d8d45c0a86e3cc379fd474c0f"
+  }
+}

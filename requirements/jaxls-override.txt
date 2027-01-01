@@ -1,0 +1,2 @@
+# Pin the transitive Git reference from Pyroki to the same source as uv.lock.
+jaxls @ git+https://github.com/brentyi/jaxls.git@50a58be88c5ef74532f09e3f55268b4f02c490e3

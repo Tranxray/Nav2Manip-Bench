@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the Nav2Manip paper."
+title: Nav2Manip-Bench
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/Tranxray/Nav2Manip-Bench"
+url: "https://pku-epic.github.io/Nav2Manip-Web/"
+license: Apache-2.0
+authors:
+  - name: Nav2Manip-Bench contributors
+preferred-citation:
+  type: article
+  title: "Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model"
+  authors:
+    - given-names: Jiahang
+      family-names: Liu
+    - given-names: Tianyu
+      family-names: Xu
+    - given-names: Wenbo
+      family-names: Cui
+    - given-names: Renshuo
+      family-names: Chi
+    - given-names: Zhiyong
+      family-names: Wang
+    - given-names: Lu
+      family-names: Yue
+    - given-names: Minghan
+      family-names: Li
+    - given-names: Jiawei
+      family-names: Chen
+    - given-names: Ruochen
+      family-names: Xu
+    - given-names: Zhizheng
+      family-names: Zhang
+    - given-names: He
+      family-names: Wang
+  journal: "arXiv preprint arXiv:2612.20732v1"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.20732v1"

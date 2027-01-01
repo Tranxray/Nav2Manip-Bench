@@ -1,0 +1,27 @@
+{
+  "background": {
+    "enable": false
+  },
+  "hdri": {
+    "enable": true,
+    "hdri_dir": "hdri/hdr_4k",
+    "world_rot_yaw_range": [-3.141592653589793, 3.141592653589793],
+    "intensity_range": [4000.0, 6000.0]
+  },
+  "light": {
+    "enable": true,
+    "intensity_range": [2000.0, 12000.0],
+    "minimum_authored_intensity_fraction": 1.0,
+    "color_min": 0.9
+  },
+  "camera": {
+    "enable": true,
+    "camera_name_allowlist": ["camera_left_wrist", "camera_right_wrist"],
+    "sensor_config_path": "momanip_galbot_profile",
+    "local_pos_offset_range": [[-0.015, 0.015], [0.0, 0.0], [0.0, 0.0]],
+    "local_rot_rpy_offset_range": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]]
+  },
+  "joint": {
+    "enable": false
+  }
+}

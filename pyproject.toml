@@ -1,0 +1,70 @@
+[project]
+name = "nav2manip-score"
+version = "1.1.2"
+description = "Offline scoring and paired comparisons for Nav2Manip-Bench"
+readme = "readme.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nav2manip-score = "nav2manip_score.cli:main"
+
+[dependency-groups]
+test = ["pytest>=8", "scipy", "h5py", "numpy>=1.24", "msgpack>=1.0.8", "websockets>=14"]
+records = ["h5py", "numpy>=1.24"]
+native = ["h5py==3.16.0", "numpy==1.26.4", "scipy==1.15.3", "mujoco==3.4.0", "python-fcl==0.7.0.11"]
+# Isaac Sim provides Kit and the camera extensions in the rendering process.
+simulator = [
+  "h5py==3.16.0",
+  "loguru",
+  "rich",
+  "json5",
+  "opencv-python-headless",
+  # Keep Parquet compatible with the NumPy 1.x ABI in the simulator.
+  "pyarrow==22.0.0",
+  "pyclipper",
+  "av",
+  "imageio-ffmpeg",
+  "msgpack>=1.0.8",
+  "numpy==1.26.4",
+  "python-dotenv>=1.0.1",
+  "python-fcl==0.7.0.11",
+  "scipy==1.15.3",
+  "shapely==2.1.2",
+  "mujoco==3.4.0",
+  "pyroki @ git+https://github.com/chungmin99/pyroki.git@388e43e1fc0d0ee382968d3dd72970fd62a0450c",
+  "jaxls @ git+https://github.com/brentyi/jaxls.git@50a58be88c5ef74532f09e3f55268b4f02c490e3",
+  "jax==0.6.2",
+  "jaxlib==0.6.2",
+  "jax-dataclasses==1.6.3",
+  "jaxlie==1.5.0",
+  "yourdfpy==0.0.58",
+  "transforms3d",
+  "trimesh",
+  "rtree",
+  "websockets>=14.0",
+]
+
+[tool.uv]
+environments = ["python_version >= '3.11' and python_version < '3.13'"]
+# Pyroki also requests the default branch of jaxls. Pin both edges to the same revision.
+override-dependencies = ["jaxls @ git+https://github.com/brentyi/jaxls.git@50a58be88c5ef74532f09e3f55268b4f02c490e3"]
+
+[tool.uv.dependency-groups]
+native = {requires-python = ">=3.11,<3.13"}
+simulator = {requires-python = ">=3.11,<3.12"}
+
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nav2manip_score*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src"]
